@@ -1,0 +1,222 @@
+{
+  "versao": 1,
+  "colunas": [
+    {
+      "id": "marcos",
+      "nome": "Marcos"
+    },
+    {
+      "id": "fazer",
+      "nome": "A fazer"
+    },
+    {
+      "id": "fazendo",
+      "nome": "Fazendo"
+    },
+    {
+      "id": "revisar",
+      "nome": "Para revisar"
+    },
+    {
+      "id": "feito",
+      "nome": "Feito"
+    }
+  ],
+  "areas": [
+    "Design",
+    "Programação",
+    "Design e programação",
+    "Arte e áudio",
+    "Roteiro e programação",
+    "Integração",
+    "Playtest"
+  ],
+  "pessoas": [
+    "Roberto",
+    "Renato"
+  ],
+  "cartoes": [
+    {
+      "id": "c001",
+      "coluna": "marcos",
+      "titulo": "Marco 1: Rua de teste",
+      "descricao": "Entrega: rua de teste com subida, duas faixas, obstáculo, bicicleta, 125, chegada e reinício.\n\nCritério para avançar: uma pessoa consegue concluir com os dois veículos e explicar o que fez de diferente na subida e na frenagem.",
+      "area": "",
+      "marco": 1,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c002",
+      "coluna": "marcos",
+      "titulo": "Marco 2: Demo Liberdade–Glicério",
+      "descricao": "Entrega: levar Babi na 125, encontrar o caminhão, escolher uma saída, chegar ao pátio, proteger Davi e receber Boca Boa.\n\nCritério para avançar: as três saídas chegam ao pátio. Uma derrota retoma na arena. Quem joga consegue dizer quem protegeu e o que a carta muda.",
+      "area": "",
+      "marco": 2,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c003",
+      "coluna": "marcos",
+      "titulo": "Marco 3: Primeira ROM de teste",
+      "descricao": "Entrega: recriar a rua, o painel de escolhas e um trecho da arena com a maior concentração prevista de personagens.\n\nCritério para avançar: no emulador, conferir resposta dos botões, leitura, sobreposição de sprites, som e fluidez. Registrar limites de produção e validar em console real quando disponível. Fazer isso antes de encomendar a arte das dez fases.",
+      "area": "",
+      "marco": 3,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c004",
+      "coluna": "marcos",
+      "titulo": "Marco 4: Campanha completa com arte provisória",
+      "descricao": "Entrega: integrar a abertura de bicicleta e a compra da 125, a ascensão com a 160, a ruptura com Davi, a 250 emprestada e o epílogo.\n\nCritério para avançar: completar as dez fases pelos dois caminhos da fase 9. Testar save e retomada nas trocas de veículo. Um jogador que falhou nas rolagens ainda chega ao final.",
+      "area": "",
+      "marco": 4,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c005",
+      "coluna": "marcos",
+      "titulo": "Marco 5: Versão de navegador para publicação",
+      "descricao": "Entrega: finalizar sprites, cenários, animações, trilha, efeitos, controles de teclado e gamepad e salvar entre fases.\n\nCritério para avançar: jogadores externos completam a campanha, entendem os objetivos e identificam o veículo pela pilotagem. Testar recarga e conclusão em navegadores escolhidos para o lançamento.",
+      "area": "",
+      "marco": 5,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c006",
+      "coluna": "marcos",
+      "titulo": "Marco 6: Port completo",
+      "descricao": "Entrega: levar os capítulos validados para o motor do console em lotes.\n\nCritério para avançar: conferir rotas, probabilidades, recompensas, legibilidade e retomada contra os mesmos casos da versão de navegador. Validar a ROM completa no equipamento de destino.",
+      "area": "",
+      "marco": 6,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c007",
+      "coluna": "fazer",
+      "titulo": "Desenhar a rua em blocos e mapear os botões",
+      "descricao": "Desenhar a rua em blocos e mapear direcional, A, B e C. Entrega inicial para teclado e controle, com a mesma disposição lógica.",
+      "area": "Design e programação",
+      "marco": 1,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c008",
+      "coluna": "fazer",
+      "titulo": "Deslocamento lateral, troca de faixa, colisão e reinício",
+      "descricao": "Implementar deslocamento lateral, troca de faixa, colisão e reinício. Usar um perfil de veículo para ajustar aceleração, frenagem e fôlego.",
+      "area": "Programação",
+      "marco": 1,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c009",
+      "coluna": "fazer",
+      "titulo": "Ajustar os dois perfis de veículo no mesmo percurso",
+      "descricao": "Ajustar os dois perfis no mesmo percurso. Observar gente jogando sem explicação. Anotar onde perdeu o controle ou não entendeu a diferença.",
+      "area": "Design",
+      "marco": 1,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c00a",
+      "coluna": "fazer",
+      "titulo": "Acabamento de uma quadra representativa",
+      "descricao": "Dar acabamento a uma quadra representativa. Testar silhueta do Motoca, garupa, obstáculos, contraste do fundo e som de uma arrancada. Essa quadra define o custo visual por fase.",
+      "area": "Arte e áudio",
+      "marco": 1,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c00b",
+      "coluna": "fazer",
+      "titulo": "Encontro do caminhão como dados",
+      "descricao": "Criar o encontro do caminhão como dados. Cada alternativa tem texto, dificuldade, bônus, saídas de sucesso e falha. Incluir a opção de esperar. Fixar o resultado durante testes para verificar cada saída.",
+      "area": "Roteiro e programação",
+      "marco": 2,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c00c",
+      "coluna": "fazer",
+      "titulo": "Primeiro combate: dois inimigos e uma saída para Davi",
+      "descricao": "Montar o primeiro combate com dois inimigos e uma saída para Davi. Afinar alcance, reação ao golpe e leitura em profundidade. Separar o ponto de retomada da corrida anterior.",
+      "area": "Design e programação",
+      "marco": 2,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c00d",
+      "coluna": "fazer",
+      "titulo": "Ligar rua e pátio",
+      "descricao": "Ligar rua e pátio. Entregar Boca Boa uma vez ao concluir a luta e permitir repetir o encontro em modo de teste para conferir o bônus de +2.",
+      "area": "Integração",
+      "marco": 2,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    },
+    {
+      "id": "c00e",
+      "coluna": "fazer",
+      "titulo": "Playtest com três a cinco pessoas",
+      "descricao": "Observar de três a cinco pessoas. Registrar onde precisaram de ajuda, o que perceberam ao trocar de modo e se quiseram repetir algum trecho. Priorizar os bloqueios antes de acrescentar conteúdo.",
+      "area": "Playtest",
+      "marco": 2,
+      "quem": "",
+      "anexos": [],
+      "criado": "2026-12-08T17:48:59.440Z",
+      "mudou": "2026-12-08T17:48:59.440Z",
+      "por": "plano"
+    }
+  ]
+}
